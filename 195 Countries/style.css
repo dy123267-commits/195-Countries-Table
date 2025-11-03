@@ -1,0 +1,22 @@
+th{
+    background-color: darkblue;
+    color: rgb(217, 195, 195);
+}
+td{
+    background-color: skyblue;
+}
+tr:nth-child(even) td{
+    background-color: gray;
+}
+body{
+    font-family: Arial, sans-serif;
+    background-color: blanchedalmond;
+}
+h1{
+    font-family: 'Georgia', serif;
+    color: darkblue;
+}
+img{
+    width: 150px;
+    height: 100px;
+}
